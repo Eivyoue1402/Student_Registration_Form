@@ -1,5 +1,7 @@
 # Student Registration Form
 
+Using React JavaScript, `useState`, and `useRef`.
+
 ## Measuring Part A renders
 
 Part A uses controlled inputs and `useState`. Open the browser developer console,
